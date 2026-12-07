@@ -7,3 +7,31 @@ npm install @reduxjs/toolkit react-redux
 
 ctrl+ ` :- to open terminal 
 
+npm install tailwindcss @tailwindcss/vite
+vite.config.ts:-
+import { defineConfig } from 'vite'
+import tailwindcss from '@tailwindcss/vite'
+
+export default defineConfig({
+  plugins: [
+    tailwindcss(),
+  ],
+})
+
+index.cs :- 
+@import "tailwindcss";
+
+html:- 
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/src/style.css" rel="stylesheet">
+</head>
+<body>
+  <h1 class="text-3xl font-bold underline">
+    Hello world!
+  </h1>
+</body>
+</html>
