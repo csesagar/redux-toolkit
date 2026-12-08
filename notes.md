@@ -35,3 +35,7 @@ html:-
   </h1>
 </body>
 </html>
+
+>npm i axios
+
+>npm i react-router-dom
