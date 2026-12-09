@@ -1,8 +1,12 @@
 import { configureStore } from "@reduxjs/toolkit";
 import counterReducer from './features/counterSlice'
+import searchReducer from './features/searchSlice'
+import collectionReducer from './features/collectionSlice'
 
 export const store = configureStore({
     reducer:{
-        counter:counterReducer
+        counter:counterReducer,
+        search:searchReducer,
+        collection:collectionReducer
     }
 })

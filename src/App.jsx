@@ -2,13 +2,18 @@
 // import { useDispatch, useSelector } from 'react-redux'
 // import { decrement, increment, incrementByAmount } from './redux/features/counterSlice'
 
+import { Route, Routes } from "react-router-dom";
+import HomePage from "./pages/HomePage";
+import CollectionPage from "./pages/CollectionPage";
+import Navbar from "./components/Navbar";
+import { ToastContainer } from "react-toastify";
+
 const App = () => {
+  //   const dispatch = useDispatch()
 
-//   const dispatch = useDispatch()
+  //   const count = useSelector((state) => state.counter.value)
 
-//   const count = useSelector((state) => state.counter.value)
-
-//   const [num, setNum] = useState(5)
+  //   const [num, setNum] = useState(5)
 
   return (
     // <div>
@@ -25,7 +30,6 @@ const App = () => {
     //     Decrement
     //   </button>
 
-
     //   <input
     //     value={num}
     //     type="number"
@@ -33,19 +37,25 @@ const App = () => {
     //       setNum(e.target.value)
     //     }} />
 
-
     //   <button onClick={() => {
     //     dispatch(incrementByAmount(Number(num)))
     //   }}>
     //     Increase by Amount
     //   </button>
     // </div>
-    <>
-    <h1 class="text-3xl font-bold underline">
-    Hello world!
-  </h1>
-  </>
-  )
-}
 
-export default App
+    <>
+      <div className="min-h-screen text-white w-full bg-gray-950">
+        <Navbar />
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/collection" element={<CollectionPage />} />
+        </Routes>
+
+        <ToastContainer />
+      </div>
+    </>
+  );
+};
+
+export default App;

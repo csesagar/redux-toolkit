@@ -1,11 +1,24 @@
-import React from 'react'
-
+import { useSelector } from "react-redux";
+import ResultGrid from "../components/ResultGrid";
+import SearchBar from "../components/SearchBar";
+import Tabs from "../components/Tabs";
 const HomePage = () => {
+  const { query } = useSelector((store) => store.search);
+
   return (
     <div>
-      
-    </div>
-  )
-}
+      <SearchBar />
 
-export default HomePage
+      {query != "" ? (
+        <div>
+          <Tabs />
+          <ResultGrid />
+        </div>
+      ) : (
+        ""
+      )}
+    </div>
+  );
+};
+
+export default HomePage;
